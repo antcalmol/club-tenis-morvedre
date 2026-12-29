@@ -13,7 +13,7 @@ Prototipo en Figma del sistema de reserva de pistas del Club Tenis Morvedre. Cor
 | 3. Guía de estilos | Estilos, iconos y componentes con estados | Hecha |
 | 4. Pantallas | 9 pantallas de escritorio y 8 de móvil, con mensajes | Hecha |
 | 5. Prototipo | Navegación entre pantallas | Hecha |
-| 6. Informe | PDF justificativo (máximo 2 páginas) | Pendiente |
+| 6. Informe | PDF justificativo (máximo 2 páginas) | Hecha (entregado) |
 
 ## Estructura del archivo de Figma
 
