@@ -9,11 +9,33 @@ Prototipo en Figma del sistema de reserva de pistas del Club Tenis Morvedre. Cor
 | Fase | Contenido | Estado |
 | --- | --- | --- |
 | 1. Planificación | Principios de comunicación visual, paleta y tipografía | Hecha (08/12/2026) |
-| 2. Wireframes | Dos alternativas de la pantalla principal, escritorio y móvil | Pendiente (11-13/12) |
-| 3. Guía de estilos | Estilos, espaciados y componentes con estados | Pendiente (14-16/12) |
-| 4. Pantallas | 6 pantallas de escritorio y 6 de móvil, con mensajes | Pendiente (17-20/12) |
-| 5. Prototipo | Navegación entre pantallas | Pendiente (21/12) |
-| 6. Informe | PDF justificativo (máximo 2 páginas) | Pendiente (22/12) |
+| 2. Wireframes | Alternativas de la pantalla de calendario | Hecha |
+| 3. Guía de estilos | Estilos, iconos y componentes con estados | Hecha |
+| 4. Pantallas | 9 pantallas de escritorio y 8 de móvil, con mensajes | Hecha |
+| 5. Prototipo | Navegación entre pantallas | Hecha |
+| 6. Informe | PDF justificativo (máximo 2 páginas) | Pendiente |
+
+## Estructura del archivo de Figma
+
+| Página | Contenido |
+| --- | --- |
+| [1 · Planificación y wireframes](https://www.figma.com/design/yPwJe21eNKPLh6qQYyWFT5?node-id=0-1) | Paleta, tipografía, principios y wireframes del calendario |
+| [2 · Guía de estilos](https://www.figma.com/design/yPwJe21eNKPLh6qQYyWFT5?node-id=4-2) | Iconos, botón, franja, día, campo, aviso, cabeceras, navegación inferior, ventana emergente y tarjeta de reserva |
+| [3 · Pantallas](https://www.figma.com/design/yPwJe21eNKPLh6qQYyWFT5?node-id=4-3) | Pantallas de escritorio (1440 × 1024) y móvil (390 × 844) |
+
+## Pantallas
+
+| Nº | Pantalla | Escritorio | Móvil |
+| --- | --- | --- | --- |
+| 01 | Inicio de sesión | [Ver](https://www.figma.com/design/yPwJe21eNKPLh6qQYyWFT5?node-id=52-81) | [Ver](https://www.figma.com/design/yPwJe21eNKPLh6qQYyWFT5?node-id=65-100) |
+| 01b | Inicio de sesión con error | [Ver](https://www.figma.com/design/yPwJe21eNKPLh6qQYyWFT5?node-id=56-119) | [Ver](https://www.figma.com/design/yPwJe21eNKPLh6qQYyWFT5?node-id=65-118) |
+| 02 | Calendario de disponibilidad | [Ver](https://www.figma.com/design/yPwJe21eNKPLh6qQYyWFT5?node-id=69-150) | [Ver](https://www.figma.com/design/yPwJe21eNKPLh6qQYyWFT5?node-id=86-227) |
+| 03 | Confirmar reserva | [Ver](https://www.figma.com/design/yPwJe21eNKPLh6qQYyWFT5?node-id=95-246) | [Ver](https://www.figma.com/design/yPwJe21eNKPLh6qQYyWFT5?node-id=99-480) |
+| 04 | Reserva confirmada | [Ver](https://www.figma.com/design/yPwJe21eNKPLh6qQYyWFT5?node-id=104-436) | [Ver](https://www.figma.com/design/yPwJe21eNKPLh6qQYyWFT5?node-id=104-661) |
+| 05 | Franja no disponible | [Ver](https://www.figma.com/design/yPwJe21eNKPLh6qQYyWFT5?node-id=106-638) | [Ver](https://www.figma.com/design/yPwJe21eNKPLh6qQYyWFT5?node-id=106-858) |
+| 06 | Mis reservas | [Ver](https://www.figma.com/design/yPwJe21eNKPLh6qQYyWFT5?node-id=110-827) | [Ver](https://www.figma.com/design/yPwJe21eNKPLh6qQYyWFT5?node-id=111-1017) |
+| 06b | Cancelar reserva | [Ver](https://www.figma.com/design/yPwJe21eNKPLh6qQYyWFT5?node-id=115-1013) | [Ver](https://www.figma.com/design/yPwJe21eNKPLh6qQYyWFT5?node-id=115-1109) |
+| 07 | Bloquear franjas (administrador) | [Ver](https://www.figma.com/design/yPwJe21eNKPLh6qQYyWFT5?node-id=118-1092) | — |
 
 ## Paleta de colores
 
